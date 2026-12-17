@@ -126,7 +126,12 @@
     .final-art a { display: block; }
     .final-art a:focus-visible { outline: 3px solid var(--blue); outline-offset: -3px; }
     .final-art img { display: block; width: 100%; height: auto; }
-    #home .hero { border-radius: 0 0 22px 22px; }
+    #home .hero { border-radius: 0 0 22px 22px; justify-content: space-between; gap: 38px; }
+    #home .hero::after { display: none; }
+    #home .hero-content { flex: 1 1 0; min-width: 0; }
+    .hero-team { flex: 0 0 clamp(235px, 30vw, 350px); margin: 0; position: relative; z-index: 1; text-align: center; }
+    .hero-team img { display: block; width: 100%; height: auto; border-radius: 15px; box-shadow: 0 15px 34px rgba(0, 0, 0, .28); }
+    .hero-team figcaption { margin-top: 9px; color: #dceaf3; font-size: 11px; }
     .mockup-badge {
       display: inline-block;
       margin-top: 20px;
@@ -294,6 +299,8 @@
       nav a { padding: 11px; }
       .cards { grid-template-columns: repeat(2, 1fr); }
       .hero { padding: 38px 30px; }
+      #home .hero { flex-direction: column; align-items: stretch; gap: 30px; }
+      .hero-team { flex: none; width: min(100%, 360px); align-self: center; }
     }
     @media (max-width: 560px) {
       main { padding: 18px 14px 40px; }
@@ -346,6 +353,10 @@
           <a class="primary-button" href="#student" data-page="student">Explorer le campus →</a>
           <div class="mockup-badge">✦ Maquette d'idée · Hackathon La Plateforme</div>
         </div>
+        <figure class="hero-team">
+          <img src="laplateforme-portraits.png" alt="Mosaïque de neuf portraits issue de la présentation de La Plateforme_." decoding="async">
+          <figcaption>Visuel de présentation de La Plateforme_</figcaption>
+        </figure>
       </div>
 
       <div class="section-heading">
