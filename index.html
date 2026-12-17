@@ -116,6 +116,16 @@
       width: 100%;
       height: auto;
     }
+    .final-art {
+      margin: 46px 0 0;
+      overflow: hidden;
+      border-radius: 22px;
+      background: var(--navy);
+      box-shadow: 0 14px 32px rgba(13, 35, 59, .14);
+    }
+    .final-art a { display: block; }
+    .final-art a:focus-visible { outline: 3px solid var(--blue); outline-offset: -3px; }
+    .final-art img { display: block; width: 100%; height: auto; }
     #home .hero { border-radius: 0 0 22px 22px; }
     .mockup-badge {
       display: inline-block;
@@ -290,6 +300,7 @@
       .nav-wrap { padding: 12px 15px; }
       .hero { min-height: 350px; padding: 30px 23px; border-radius: 15px; }
       .home-art { border-radius: 15px 15px 0 0; }
+      .final-art { margin-top: 30px; border-radius: 15px; }
       #home .hero { border-radius: 0 0 15px 15px; }
       .hero::after { right: -15%; top: 30%; font-size: 190px; }
       .cards, .stats { grid-template-columns: 1fr; }
@@ -349,6 +360,11 @@
         <article class="card"><div class="card-icon">🛡️</div><h3>Centre cybersécurité</h3><p>Bons réflexes et signalement d'une activité suspecte.</p><a href="#cyber" data-page="cyber">Se sensibiliser →</a></article>
         <article class="card"><div class="card-icon">⚙️</div><h3>Administration</h3><p>Gestion et protection de l'infrastructure du campus.</p><a href="#admin" data-page="admin">Voir le concept →</a></article>
       </div>
+      <figure class="final-art">
+        <a href="secure-campus-kintsugi.png" target="_blank" rel="noopener" aria-label="Voir l'illustration SECURE CAMPUS en grand">
+          <img src="secure-campus-kintsugi.png" alt="Un bol inspiré du Kintsugi relie l'organisation, l'apprentissage, la sécurité et l'entraide au campus." loading="lazy" decoding="async">
+        </a>
+      </figure>
     </section>
 
     <!-- STUDENT -->
